@@ -1,0 +1,16 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.meal-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.ingredient-list {
+  padding-left: 18px;
+}
+
+.ingredient-list li {
+  font-size: 0.9rem;
+}
